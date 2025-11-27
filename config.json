@@ -1,21 +1,21 @@
 {
 	"head": {
-		"title": "SimonAKing",
-		"description": "Author:SimonAKing,Category:Personal Blog",
+		"title": "Nolan",
+		"description": "Author:Nolan,Category:Personal Blog",
 		"favicon": "favicon.ico"
 	},
 	"intro": {
-		"title": "SimonAKing",
-		"subtitle": "Front back left right end engineer",
+		"title": "Nolan",
+		"subtitle": "Student of New York University Shanghai",
 		"enter": "enter",
 		"supportAuthor": true,
 		"background": true
 	},
 	"main": {
-		"name": "SimonAKing",
-		"signature": "Code & Input & Output",
+		"name": "Nolan",
+		"signature": "Do not go gentle into that good night",
 		"avatar": {
-			"link": "assets/avatar.jpg",
+			"link": "assets/xn.jpg",
 			"height": "100",
 			"width": "100"
 		},
@@ -30,13 +30,8 @@
 				"icon": "xiaolian",
 				"text": "About"
 			},
-			"third": {
-				"href": "mailto:hi@simonaking.com",
-				"icon": "email",
-				"text": "Email"
-			},
 			"fourth": {
-				"href": "https://github.com/SimonAKing",
+				"href": "https://github.com/Nolan180940",
 				"icon": "github",
 				"text": "Github"
 			}
